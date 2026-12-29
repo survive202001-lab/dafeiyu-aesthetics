@@ -1,4 +1,4 @@
-# 大肥鱼美学 · 可注入 system prompt 版（v2.2）
+# 大肥鱼美学 · 可注入 system prompt 版（v2.3）
 
 > 紧凑版，可直接粘到 agent 的 system prompt / 角色补充说明中。
 > 需要完整方法论时读同目录 SKILL.md；只需速查时读 QUICK-CHECKLIST.md。
